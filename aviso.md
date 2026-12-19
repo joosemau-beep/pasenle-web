@@ -7,7 +7,7 @@ correo:
 ---
 # Aviso de privacidad de Pásenle
 
-Última actualización: 2 de noviembre de 2026
+Última actualización: 18 de diciembre de 2026
 
 Este aviso explica qué datos tuyos usa Pásenle, para qué los usa y quién los ve. También explica cómo puedes pedir que los corrijamos o los borremos. Es el aviso completo, también llamado aviso integral. Sigue la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada el 20 de marzo de 2025.
 
@@ -21,8 +21,9 @@ Este aviso explica qué datos tuyos usa Pásenle, para qué los usa y quién los
 - La cuenta de tu mesa que guarda el restaurante al cobrar sirve para su resumen del mes y, junta con otras y sin nombres, para nuestras estadísticas.
 - Cancelar es gratis hasta 30 minutos antes. Cada falta te deja un aviso privado. Con 4 faltas en 12 meses, tu cuenta queda en pausa hasta que una persona la revise.
 - Tus mesas apartadas se guardan en tu teléfono para que las veas sin señal. Eso no sale de tu teléfono.
-- Tu ubicación es opcional y aproximada: solo se usa si tocas "Cerca de ti". No la mandamos a nuestro servidor ni la guardamos, pero el mapa se centra ahí y el que hace el mapa (Apple o Google) recibe esa zona para dibujarla. No usamos analíticas, publicidad ni rastreo.
-- Puedes borrar tu cuenta desde la app o pedirlo por WhatsApp. Tus datos personales se borran en máximo 30 días. Si entraste con Apple y la borras desde la app, le avisamos a Apple.
+- Tu ubicación es opcional y aproximada: solo se usa si tocas "Cerca de ti". No la mandamos a nuestro servidor ni la guardamos, pero el mapa se centra ahí y el que hace el mapa (Apple o Google) recibe esa zona para dibujarla. No usamos publicidad, rastreo ni herramientas de analíticas de otras empresas.
+- La app anota por cuáles pasos del primer uso pasa cada teléfono, sin tu celular, tu nombre ni tu cuenta. Se borra a los 90 días.
+- Puedes borrar tu cuenta desde la app o pedirlo por WhatsApp. Tus datos personales se borran en máximo 30 días. La huella de tu celular se queda 12 meses en las reservas que contaron como falta, sin tu nombre ni tu celular. Si entraste con Apple y la borras desde la app, le avisamos a Apple.
 
 ## 1. Quién es responsable de tus datos
 
@@ -108,13 +109,17 @@ La app no puede cambiar este registro, y la base de datos rechaza cualquier camb
 
 Si la app falla, guardamos qué tipo de falla fue, en qué pantalla, en qué versión de la app, si es iPhone o Android y en qué parte del código pasó. No guardamos ningún dato tuyo: ni el mensaje del error, ni tu cuenta, ni tu celular, ni tu teléfono. Se borra a los 30 días. La versión de demostración no manda nada.
 
+### Los pasos del primer uso
+
+La app anota por cuáles pasos del primer uso pasa cada teléfono: que abrió la app, movió las horas, abrió un restaurante, tocó Apartar, pidió su código y apartó su primera mesa. Del lado del restaurante: que entró, salió en la app, practicó con la mesa de ejemplo y marcó su primera llegada. Cada paso se anota una sola vez, con la versión de la app y si es iPhone o Android. No lleva tu celular, tu nombre ni tu cuenta: el teléfono se distingue con un identificador al azar que inventa la app y que guarda tu teléfono. Nos sirve para saber en qué paso se queda la gente y arreglarlo. Se borra a los 90 días. La versión de demostración no manda nada.
+
 ### Lo que guarda tu teléfono
 
 Esto se queda en tu teléfono. No nos lo manda a nosotros ni a nadie más:
 
 - Si ya viste la bienvenida.
 - **Tus mesas apartadas que todavía no pasan:** la clave de mesa, el restaurante con su dirección y su ubicación, la fecha, la hora, cuántas personas van y el descuento. Sirven para que las veas aunque no tengas señal. Se borran cuando la mesa pasa, al cerrar sesión o al borrar la app.
-- **Los recordatorios de tus mesas,** si los pides: un aviso 2 horas antes de cada mesa, con el restaurante, la hora y tu clave. Los programa tu teléfono. Los puedes apagar en Perfil.
+- **Los recordatorios de tus mesas,** si los pides: un aviso antes de cada mesa, con el restaurante, la hora y tu clave. Los programa tu teléfono. Los puedes apagar en Perfil.
 - Tu sesión, para que no tengas que entrar cada vez. Lleva tus llaves de acceso, tu identificador de cuenta y tu celular, y tu correo si entraste con Apple o Google. Se borra al cerrar sesión (Perfil > Cerrar sesión) o al borrar la app.
 - Copias temporales de las fotos que eliges para una reseña. La app no las borra.
 - Si tienes un restaurante o eres de su equipo: cuál sucursal elegiste, si estabas en el lado del restaurante, a qué locales ya entraste en ese teléfono (se borra al cerrar sesión) y la última pestaña que usaste en Cobrar. También las marcas de "Llegaron" mientras no se mandan: la reserva, cuántos llegaron y si fue a tiempo. Esas sí nos llegan en cuanto hay señal, y entonces se borran del teléfono.
@@ -217,7 +222,7 @@ Las personas del equipo con permiso de administración ven:
 - las reseñas reportadas y las que detuvo el filtro de palabras: el texto, las fotos, cuántos reportes tienen y los motivos, sin quién las reportó
 - un tablero de los últimos 90 días que cuenta, por persona, sus reservas, sus "no llegó", sus casos y cuántas veces dijo "Sí fui" o "No me dieron mesa"
 - las cuentas en pausa, sin tu celular
-- las fallas de la app, que no traen ningún dato tuyo
+- las fallas de la app y los pasos del primer uso, que no traen ningún dato tuyo
 
 Quien entra al panel de nuestro proveedor de base de datos ve todo, incluidos tu celular y tu correo. Desde ahí damos soporte.
 
@@ -290,7 +295,7 @@ Las faltas, los límites y la pausa se cuentan por tu cuenta y también por la h
 ### Lo que decide una persona
 
 - **"No llegó"** lo marca el restaurante, una sola vez, entre 15 minutos y 4 horas después de tu hora.
-- **Cuántos llegaron y si llegaron tarde** lo marca el restaurante. Si llegas más de 15 minutos tarde, tu visita cuenta a precio normal, salvo que el restaurante te dé el descuento al cobrar.
+- **Cuántos llegaron y si llegaron tarde** lo marca el restaurante. Pasados 15 minutos ya no tienes derecho al descuento; el restaurante puede dártelo si quiere.
 - **Los casos** los resuelve una persona de nuestro equipo.
   - Si decide que llegaste, la reserva cuenta como visita.
   - Si decide que no llegaste, la falta cuenta desde el día en que se resolvió.
@@ -310,7 +315,7 @@ Tus datos se guardan mientras tengas cuenta. Los plazos de la sección 6 (12 mes
 
 Lo que se queda sin tu nombre al borrar tu cuenta (sección 8) lo guardamos mientras sirva para cobrarle al restaurante, para su resumen del mes y, juntos y sin nombres, para nuestras estadísticas, para atender una aclaración o porque una ley lo pida.
 
-Las fallas de la app se borran a los 30 días.
+Las fallas de la app se borran a los 30 días. Los pasos del primer uso, a los 90 días.
 
 Si nuestro proveedor guarda copias de respaldo de la base de datos, esas copias se borran solas en máximo 7 días.
 
@@ -329,7 +334,7 @@ Los pasos también están en pasenle.com/borrar-cuenta.html.
 ### Qué pasa al borrarla
 
 - Se borran tu cuenta, tu celular, tu nombre y, si entraste con Apple o Google, tu correo y su identificador.
-- Si entraste con Apple, al borrarla desde la app te pedimos entrar con Apple una vez más y le avisamos a Apple que ya no tienes cuenta. Así Pásenle deja de salir en tu lista de apps que usan "Iniciar sesión con Apple". Si la borramos nosotros porque nos lo pediste, quítala tú de esa lista en los ajustes de tu cuenta de Apple.
+- Si entraste con Apple, al borrarla desde la app le avisamos a Apple que ya no tienes cuenta. Así Pásenle deja de salir en tu lista de apps que usan "Iniciar sesión con Apple". Si la borramos nosotros porque nos lo pediste, quítala tú de esa lista en los ajustes de tu cuenta de Apple.
 - Si entraste con Google, puedes quitarle el acceso a Pásenle en los ajustes de tu cuenta de Google.
 - Se borran el texto y las fotos de tus calificaciones. Las estrellas se quedan, sin tu nombre, porque son parte de la calificación del restaurante.
 - Se borran tus avisos y lo que escribiste y tus fotos en tus casos.
@@ -412,7 +417,7 @@ Si eres madre, padre o tutor y crees que un menor nos dio sus datos, escríbenos
 
 ## 13. Rastreo, analíticas y publicidad
 
-- No usamos analíticas ni publicidad. De las fallas de la app solo guardamos lo que dice la sección 2 ("Si la app falla"), sin ningún dato tuyo.
+- No usamos publicidad ni herramientas de analíticas de otras empresas. Lo único que medimos nosotros son los pasos del primer uso (sección 2), sin tu celular, tu nombre ni tu cuenta. De las fallas de la app solo guardamos lo que dice la sección 2 ("Si la app falla"), sin ningún dato tuyo.
 - No te rastreamos entre apps o sitios, por eso la app no te pide permiso de rastreo.
 - La app no usa cookies ni nada parecido para seguirte.
 - No te mandamos notificaciones desde nuestro servidor. Los recordatorios de tus mesas los programa tu teléfono, solo si los pides.

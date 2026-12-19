@@ -11,6 +11,10 @@
             "comment": "QR del boleto: la mesa en Hoy"
           },
           {
+            "/": "/entrar",
+            "comment": "la puerta del restaurante"
+          },
+          {
             "/": "/*",
             "?": {
               "de": "?*"
