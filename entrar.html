@@ -31,6 +31,7 @@
 <link rel="preload" href="fuentes/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fuentes/Figtree-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/sitio.css">
+<link rel="stylesheet" href="css/tiendas.css">
 <style>
   .entrar { max-width: 620px; margin: 0 auto; padding: 72px 20px 110px; }
   .entrar h1 { font-family: Anton, sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(40px, 6vw, 68px); line-height: 1.04; margin: 14px 0 20px; color: var(--hondo); text-shadow: .05em .05em 0 var(--agua); }
@@ -39,7 +40,7 @@
   .entrar .nota { font-size: 16px; margin-top: 28px; }
 </style>
 </head>
-<body class="papel">
+<body class="papel" data-descarga>
 <header class="toldo">
   <div class="envoltura nav">
     <a class="marca" href="index.html"><b data-nombre>Pásenle</b><small data-ciudad>Guadalajara</small></a>
@@ -51,10 +52,17 @@
   <h1>Entra a tu restaurante</h1>
   <p>Esta liga abre la app de Pásenle. Si la estás viendo aquí, todavía no la tienes en este teléfono.</p>
   <ol>
-    <li>Instala Pásenle desde la tienda de tu teléfono.</li>
+    <li>Instala Pásenle con el botón de abajo.</li>
     <li>Abre la app y ve a Perfil.</li>
-    <li>Toca "Entra a tu restaurante" y escribe el celular que le diste a Pásenle. Te llega un código por WhatsApp.</li>
+    <li>Toca "Entra a tu restaurante" y escribe el celular que le diste a Pásenle. Te llega un código por SMS.</li>
   </ol>
+  <div class="tiendas">
+    <a class="tienda" data-tienda>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9c-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8 2.2-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>
+      <span><small>Descárgalo en el</small><b>App Store</b></span>
+    </a>
+    <a class="tienda play" data-play><img src="img/google-play.png" width="646" height="192" alt="Descargar en Google Play"></a>
+  </div>
   <p class="nota">¿Trabajas en un restaurante? Pide que te agreguen con tu celular en Tu negocio &gt; Tu equipo.</p>
   <p class="nota">¿Quieres dar de alta tu restaurante? <a data-wa="alta" href="https://wa.me/523317636108?text=Hola%2C%20quiero%20dar%20de%20alta%20mi%20restaurante%20en%20P%C3%A1senle." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>.</p>
 </main>

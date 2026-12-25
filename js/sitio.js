@@ -8,6 +8,9 @@ const SITIO = {
   // Enlace de la app en el App Store. Se pone aquí y lo toman todas las insignias [data-tienda].
   // Vacío, esas insignias no salen; si las dos ligas están vacías, sale "Muy pronto en App Store y Google Play".
   tienda: '',
+  // La del App Store solo en las páginas con <body data-descarga>: entrar, la de cada restaurante y 404. La portada sigue
+  // en "Muy pronto" hasta abrir al público (Mau, 24-dic); ese día se pone la misma liga arriba.
+  tiendaDescarga: 'https://apps.apple.com/mx/app/id6815548486',
   // Enlace de la app en Google Play, para las insignias [data-play]. Igual que el de arriba.
   play: '',
   // "Avísame cuando salga": mientras no hay ligas de tiendas, un botón junto a "Muy pronto" que abre WhatsApp con el
@@ -18,6 +21,7 @@ const SITIO = {
   mensajes: {
     aviso: 'Hola, avísame cuando salga Pásenle.',
     restaurante: 'Hola, tengo un restaurante y quiero entrar al piloto de Pásenle.',
+    alta: 'Hola, quiero dar de alta mi restaurante en Pásenle.',
     ayuda: 'Hola, necesito ayuda con Pásenle.',
     borrar: 'Hola, quiero borrar mi cuenta de Pásenle. Te escribo desde el celular de mi cuenta.',
     google: 'Hola, necesito ayuda para poner mi liga de Pásenle en Google.',
@@ -33,7 +37,9 @@ const SITIO = {
   // Una insignia sin liga no lleva a ningún lado: se quita. Donde no queda ninguna, "Muy pronto".
   // ponytail: con una sola liga, el reloj del celular enseña solo la de su tienda (comensal.css) y en el otro
   // teléfono queda sin insignia; si alguna vez sale una tienda antes que la otra, enseñar ahí la que sí hay.
-  $$('[data-tienda]').forEach((a) => (SITIO.tienda ? (a.href = SITIO.tienda) : a.remove()));
+  const descarga = document.body.hasAttribute('data-descarga');
+  const tienda = SITIO.tienda || (descarga ? SITIO.tiendaDescarga : '');
+  $$('[data-tienda]').forEach((a) => (tienda ? (a.href = tienda) : a.remove()));
   // Liga de un foodie (?de=ana): Google Play la cuenta como campaña (Play Console > Adquisición). La app
   // solo la ve si se abre con ella ya instalada (lib/datos/ligas.dart).
   const de = (new URLSearchParams(location.search).get('de') || '').trim().toLowerCase();
@@ -41,6 +47,12 @@ const SITIO = {
     ? `${liga}${liga.includes('?') ? '&' : '?'}referrer=${encodeURIComponent(`utm_source=foodie&utm_campaign=${de}`)}` : liga);
   $$('[data-play]').forEach((a) => (SITIO.play ? (a.href = conDe(SITIO.play)) : a.remove()));
   $$('.tiendas, #reloj').forEach((caja) => {
+    if (descarga && tienda && !SITIO.play) {
+      const android = document.createElement('p');
+      android.className = 'tiendas__android';
+      android.textContent = 'En Android, muy pronto.';
+      caja.append(android);
+    }
     if (caja.querySelector('[data-tienda], [data-play]')) return;
     const pronto = document.createElement('p');
     pronto.className = 'pronto';
